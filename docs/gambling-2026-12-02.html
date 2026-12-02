@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gambling Disorder Research &middot; 賭博疾患研究文獻日報 &middot; 2026年12月2日</title>
+<meta name="description" content="2026年12月2日 賭博疾患研究文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 100px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-section { margin-top: 48px; animation: fadeUp 0.5s ease 0.4s both; }
+  .ext-link { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .ext-link:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .ext-icon { font-size: 28px; flex-shrink: 0; }
+  .ext-name { font-size: 15px; font-weight: 700; color: var(--text); flex: 1; }
+  .ext-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 70px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🎲</div>
+    <div class="header-text">
+      <h1>Gambling Disorder Research &middot; 賭博疾患研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月2日</span>
+        <span class="badge badge-count">📊 28 篇文獻</span>
+<span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card"><h2>📋 今日文獻趨勢</h2><p class="summary-text">今日文獻聚焦於賭博疾患的病理機制驗證（GPQ量表效度、認知神經科學）、政策衝擊實證（安大略線上賭博合法化後急診就醫激增）、以及數位環境下的行為成癮跨領域研究（AI依賴、社群媒體、運動博彩行銷），呈現從個體腦機制到社會商業決定因子的多層次研究趨勢。</p></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#1</span>
+        <span class="emoji-icon">🚨</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>安大略省合法化單一事件運動博彩與線上賭博擴張後，賭博疾患急診就醫率顯著上升的人群研究</h3>
+      <p class="journal-source">JAMA Network Open (推測) &middot; Emergency Department Visits for Gambling Disorders After the Legalization of Single-Event Sports Betting and Rapid Expansion of Online Gambling</p>
+      <p>人口為基礎的中斷時間序列研究證實，安大略省開放線上賭博與運動博彩後，賭博疾患急診就醫率逐季攀升 7%，三年內整體增幅近 99%，若年男性族群風險最高，提供強力實證支持賭博自由化的公共衛生危害。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">安大略省 10 歲以上符合全民健保資格居民 (N=17,353,640)</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">2022 年 4 月單一事件運動博彩合法化與線上賭博市場開放</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">政策實施前 10 年趨勢為基線期</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">賭博疾患急診就醫率 (每百萬人口)，分層年齡、性別</span></div>
+      </div>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">流行病學</span><span class="tag">公共政策</span><span class="tag">運動博彩</span><span class="tag">線上賭博</span><span class="tag">傷害減少</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#2</span>
+        <span class="emoji-icon">🎯</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>賭博路徑問卷 (GPQ) 評分標準效度驗證：以潛在類別分析確認三大賭博亞型分類準確度</h3>
+      <p class="journal-source">Journal of Gambling Studies (推測) &middot; Evaluating the Validity and Accuracy of the Gambling Pathways Questionnaire Scoring Criteria in Differentiating Between Gambling Sub-Types</p>
+      <p>大樣本 (N=368) 驗證 GPQ 標準化評分能精準區分「行為條件型」、「情感脆弱型」與「反社會衝動型」三大賭博亞型，與資料驅動的潛在輪廓分析高度一致，奠定臨床分型工具的實證基礎。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">中到高風險問題賭徒 (PGSI ≥5)，年齡 18-73 歲</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">GPQ 九維度評分標準分類</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">潛在輪廓分析 (LPA) 衍生的經驗性亞型</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">亞型分類的一致性、聚合效度與區別效度</span></div>
+      </div>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">篩檢工具</span><span class="tag">心理治療</span><span class="tag">認知行為治療</span><span class="tag">問題性賭博</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#3</span>
+        <span class="emoji-icon">🌍</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>剛果民主共和國運動博彩者賭博認知網絡分析：罪惡感與社會壓力為核心橋接節點</h3>
+      <p class="journal-source">Addiction (推測) &middot; Network structure of gambling-related cognitions and risk behaviors among sports bettors in the Democratic Republic of the Congo</p>
+      <p>撒哈拉以南非洲首個大規模 (N=2261) 賭博認知網絡研究，發現『賭博期望』為最核心認知域，『罪惡感』與『社會壓力』連結認知與財務/心理/社會風險，擴展 I-PACE 模型於低中所得國家語境。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">金夏沙運動博彩場所招募的成年博彩者 (85.9% 男性，平均 25.6 歲)</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">賭博相關認知量表 (GRCS) 與多維風險指標測量</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">EBICglasso 網絡模型中的節點中心性與橋接強度比較</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">認知網絡結構、性別不變性、橋接節點識別</span></div>
+      </div>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">運動博彩</span><span class="tag">認知行為治療</span><span class="tag">社會決定因素</span><span class="tag">公共政策</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#4</span>
+        <span class="emoji-icon">🧠</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>賭博疾患患者的心智理論與社會解決問題缺損：表現基測驗揭示特定社會認知損傷模式</h3>
+      <p class="journal-source">Journal of Behavioral Addictions (推測) &middot; Theory of mind and social problem solving in patients with gambling disorder</p>
+      <p>賭博疾患患者在『生成』最佳社會解決方案上顯著受損，但『辨識』最佳方案與心智理論保留完好；此模式與酒精使用障礙相似，提示社會認知訓練可成治療新靶點。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">25 位賭博疾患患者、25 位酒精使用障礙患者、25 位健康對照</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">表現基心智理論與社會解決問題任務</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">三組之間的生成 vs. 辨識表現差異</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">社會問題解決流暢度與品質、心智理論準確度</span></div>
+      </div>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">神經科學</span><span class="tag">認知行為治療</span><span class="tag">衝動控制</span><span class="tag">行為成癮</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#5</span>
+        <span class="emoji-icon">📈</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>年輕成人賭博行為隨運動博彩合法化快速變遷：羅德島 2022-2024 年追蹤調查</h3>
+      <p class="journal-source">Addictive Behaviors (推測) &middot; Changes in gambling behaviors among young adults in Rhode Island, 2022-2024</p>
+      <p>雖然整體參與率未變，但年輕成人在多重賭博模式 (運動博彩、老虎機、App賭博) 參與度顯著上升，賭博類型數增加 28%，BBGS 陽性率趨增，揭示合法化下『參與深度』比『參與廣度』更具風險。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">羅德島 18-25 歲年輕成人，兩波横斷面各約 1,000 人</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">2022-2024 運動博彩與行動賭博合法化擴張</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">2022 年 vs. 2024 年賭博行為變化</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">具體賭博類型參與率、賭博類型總數、BBGS 篩檢陽性率</span></div>
+      </div>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">青少年</span><span class="tag">運動博彩</span><span class="tag">線上賭博</span><span class="tag">流行病學</span><span class="tag">傷害減少</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#6</span>
+        <span class="emoji-icon">👶</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>童年逆境經驗 (ACE) 長期追蹤至青年期問題賭博：英國 ALSPAC 世代隊列研究</h3>
+      <p class="journal-source">The Lancet Psychiatry (推測) &middot; Longitudinal associations between adverse childhood experiences and moderate-risk to problem gambling in young adulthood</p>
+      <p>前瞻測量 10 項 ACE 追蹤 3,794 名青年，多數 ACE 與問題賭博相關 (中位數 aOR=1.37)，性虐待關聯最強，PAF 顯示 ACE 可解釋 11% 問題賭博病例，強調早期創傷預防的長期獲益。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">ALSPAC 隊列 3,794 名青年成人，17/20/24 歲評估</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">前瞻記錄的 10 項童年逆境經驗 (單獨與累積)</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無 ACE 群組</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">PGSI ≥3 (中度風險至問題賭博) 的縱向關聯、人口歸因分數</span></div>
+      </div>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">流行病學</span><span class="tag">社會決定因素</span><span class="tag">青少年</span><span class="tag">自殺風險</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#7</span>
+        <span class="emoji-icon">🧲</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>rTMS 輔助 CBT 治療賭博疾患：印尼雙盲隨機對照前導研究</h3>
+      <p class="journal-source">Brain Stimulation (推測) &middot; A randomized double-blind sham-controlled preliminary study of a 5-week protocol of repetitive transcranial magnetic stimulation (rTMS) combined with cognitive behavioral therapy (CBT) for gambling disorder in Indonesia</p>
+      <p>雖主要結果 (GSAS) 未達組間差異，但主動 rTMS 組在渴望、賭博期望與『無法停止』認知扭曲上呈現更快改善，證實 rTMS 可增強 CBT 效果，為非藥物神經調節療法提供初步實證。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">27 位印尼賭博疾患患者 (線上賭博為主)</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">5 週 rTMS (真實 vs. 假刺激) 合併標準化 CBT</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">假 rTMS + CBT 對照組</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">GSAS 總分、渴望評分、賭博認知量表次量表</span></div>
+      </div>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">認知行為治療</span><span class="tag">神經科學</span><span class="tag">藥物治療</span><span class="tag">復發預防</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#8</span>
+        <span class="emoji-icon">📢</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>芬蘭定期賭徒對賭博行銷暴露與監管態度調查：壟斷業者借公衛訊息行銷、離岸業者激進促銷</h3>
+      <p class="journal-source">International Gambling Studies (推測) &middot; Gambling marketing in Finland: Experiences of exposure and regulation among Finnish individuals who gamble regularly</p>
+      <p>嚴格管制下仍普遍暴露於雙軌行銷 (壟斷商借責任賭博訊息行銷、離岸商激進廣告)，60% 受訪者支持更嚴格禁令，凸顯行銷限制執行落差與即將開放牌照制的政策悖論。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">132 位芬蘭定期賭徒</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">線上問卷調查行銷暴露感知、態度、定性訪談</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">壟斷業者 vs. 離岸業者行銷手法、現行限制 vs. 期望監管</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">行銷暴露頻率與形式、監管偏好、定性主題</span></div>
+      </div>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">公共政策</span><span class="tag">責任賭博</span><span class="tag">傷害減少</span><span class="tag">社會決定因素</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🧬</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>遺傳-環境交互作用：COMT/BDNF 基因型、童年逆境與父母支持對青年問題賭博嚴重度的差感易感性調節</h3>
+      <p class="journal-source">Addiction Biology (推測)</p>
+      <p>SALVe 隊列 (N=391) 發現 COMT/BDNF 主要等位基因呈現『差感易感性』：弱父母支持下 PGSI 高、強支持下 PGSI 低，正向養育可緩衝遺傳風險。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">神經科學</span><span class="tag">青少年</span><span class="tag">社會決定因素</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🔗</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>早期不適應圖式透過渴望思維與渴求串聯預測四大問題性過度行為 (賭博、遊戲、社媒、色情)</h3>
+      <p class="journal-source">Journal of Behavioral Addictions (推測)</p>
+      <p>伊朗社區樣本 (N=811) 驗證 EMS→渴望思維→渴求→行為嚴重度的串聯中介模式跨領域成立，但橫斷面設計限制因果推論。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">行為成癮</span><span class="tag">心理治療</span><span class="tag">認知行為治療</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🎭</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>結果期望與不適應人格特質預測賭博問題：逃避期望、自我提升期望、失抑制與對抗性為核心相關因子</h3>
+      <p class="journal-source">Psychology of Addictive Behaviors (推測)</p>
+      <p>大樣本活躍賭徒 (N=1501) 顯示逃避/自我期望與失抑制/對抗性人格最強相關；精神病態特質緩衝金錢期望效應，提示人格分層干預方向。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">心理治療</span><span class="tag">認知行為治療</span><span class="tag">問題性賭博</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">📱</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>澳洲原住民數位行銷暴露：#DigitalMob 試點研究揭示賭博廣告佔次高、男性青年暴露最多</h3>
+      <p class="journal-source">Health Promotion Journal of Australia (推測)</p>
+      <p>31 位原住民成人螢幕錄製顯示 94% 暴露不健康行銷，賭博佔 28% 為第二大類，男性≤30歲暴露量顯著較高，凸顯數位健康公平議題。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">公共政策</span><span class="tag">社會決定因素</span><span class="tag">傷害減少</span><span class="tag">運動博彩</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🧪</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>虛擬老虎機 fMRI 研究：勝局視聽提示調節神經回饋處理但未改變選擇行為</h3>
+      <p class="journal-source">Neuropsychopharmacology (推測)</p>
+      <p>20 位健康受試者跨界設計發現，勝局視聽提示降低顳葉/丘腦/島葉在勝局回饋時的活化，但未影響冒險選擇，提示神經調節與行為解離。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">神經影像</span><span class="tag">fMRI</span><span class="tag">獎賞迴路</span><span class="tag">神經科學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">📊</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>IGD 與 GD 价ence 處理的腦區元分析：右侧尾狀核頭共同聚合、GD 額外涉及苍白球</h3>
+      <p class="journal-source">Neuroscience &amp; Biobehavioral Reviews (推測)</p>
+      <p>56 篇 fMRI 研究元分析 (IGD 952例、GD 469例) 發現右側尾狀核頭為跨診斷共同聚合區，GD 額外見右苍白球/左尾狀核聚合，但異質性大需謹慎解讀。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">神經影像</span><span class="tag">fMRI</span><span class="tag">行為成癮</span><span class="tag">神經科學</span><span class="tag">多巴胺</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🕊️</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>主動無力感：成癮復原中悖論式的賦權核心歷程</h3>
+      <p class="journal-source">Substance Abuse (推測)</p>
+      <p>質性現象學研究 (n=31 復原者、9 家屬、9 治療師) 建構『主動無力感』四大主題，重構無力感為結構化、賦權的復原工具，呼應十二步驟核心哲學。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">心理治療</span><span class="tag">復發預防</span><span class="tag">正念</span><span class="tag">接受與承諾療法</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🎢</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>澳洲賭徒情緒軌迹質性研究：正負情緒在賭博過程中流動驅動、而非單向負面強化</h3>
+      <p class="journal-source">Qualitative Health Research (推測)</p>
+      <p>20 位澳洲賭徒訪談建構五大情緒主題 (情感恢復、歸屬感、負價值導航、期待興奮、情緒升級)，挑戰傳統負性強化模型，強調雙向情緒動力。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">心理治療</span><span class="tag">正念</span><span class="tag">體驗性迴避</span><span class="tag">問題性賭博</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">📋</span>
+        <span class="utility-high utility-sm">高</span>
+      </div>
+      <h3>賭博疾患循證測量綜述：依目的分類篩檢、診斷、治療結果工具並給臨床選擇建議</h3>
+      <p class="journal-source">Addiction (推測)</p>
+      <p>敘事+快速實證綜述，整合簡短/詳細篩檢、診斷訪談、治療反應量表，強調不同場景 (一般族群 vs. 臨床樣本) 效度差異，提供工具選擇決策樹。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">篩檢工具</span><span class="tag">PGSI</span><span class="tag">SOGS</span><span class="tag">公共政策</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">👨‍👩‍👧</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>父母問題性網路使用與學前兒童心理病理關聯：橫斷面雙向研究</h3>
+      <p class="journal-source">Journal of Affective Disorders (推測)</p>
+      <p>126 組親子二元組顯示父母 PIU 相關兒童總精神症狀、ADHD、特定恐懼、社交焦慮與同儕衝突較高，提示代際數位行為傳遞風險。</p>
+      <div class="card-footer">
+        <span class="tag">行為成癮</span><span class="tag">青少年</span><span class="tag">家庭傷害</span><span class="tag">ADHD</span><span class="tag">焦慮症</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">⚖️</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>青春期女性非自殺性自傷的價值決策計算建模：懲罰學習率降低與選擇持續性為認知標記</h3>
+      <p class="journal-source">JAMA Psychiatry (推測)</p>
+      <p>107 位少女 IGT 任務加計算模型發現，懲罰學習率與選擇持續性降低預測 NSSI 頻率，提供跨診斷決策缺損的計算精神醫學視角。</p>
+      <div class="card-footer">
+        <span class="tag">自殺風險</span><span class="tag">自殺防治</span><span class="tag">神經科學</span><span class="tag">青少年</span><span class="tag">認知行為治療</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🎮</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>新興成人問題性遊戲的社會規範感知：描述性/指令性規範與親密朋友群體影響最強</h3>
+      <p class="journal-source">Psychology of Addictive Behaviors (推測)</p>
+      <p>1,295 加拿大大學生顯示親密朋友群體的規範感知對遊戲頻率、時長與問題嚴重度影響最強，支持規範回饋干預方向。</p>
+      <div class="card-footer">
+        <span class="tag">行為成癮</span><span class="tag">青少年</span><span class="tag">大學生</span><span class="tag">認知行為治療</span><span class="tag">社會決定因素</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">💬</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>個人化與規範性責任賭博訊息的 fMRI 神經反應：依賭博嚴重度與謹慎自我認知差異激活 mPFC 與角迴</h3>
+      <p class="journal-source">Social Cognitive and Affective Neuroscience (推測)</p>
+      <p>42 位男性主導受試者 fMRI 顯示 mPFC 對個人化訊息活化與賭博嚴重度相關、左角迴對規範訊息活化與謹慎自我相關，支持精準傳訊策略。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">神經影像</span><span class="tag">fMRI</span><span class="tag">責任賭博</span><span class="tag">傷害減少</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">📉</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>問題性智慧型手機使用與憂鬱症狀的雙向縱向耦合：四波 RI-CLPM 顯示穩定共變大於動態預測</h3>
+      <p class="journal-source">Journal of Affective Disorders (推測)</p>
+      <p>851 位中國大學生四波追蹤，RI-CLPM 揭示 49-61% 變異屬穩定個體差異，雙向前瞻路徑微弱且模型依賴，質疑單向因果假設。</p>
+      <div class="card-footer">
+        <span class="tag">行為成癮</span><span class="tag">憂鬱症</span><span class="tag">青少年</span><span class="tag">大學生</span><span class="tag">流行病學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🤖</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>AI 輔助寫作缺失的心理生理壓力：Noaiphobia 概念提出與初探性實驗</h3>
+      <p class="journal-source">Computers in Human Behavior (推測)</p>
+      <p>18 位學生實驗發現無 AI 寫作時心率與主觀壓力顯著升高，提出『Noaiphobia』建構，但固定順序設計無法區隔戒斷與認知負荷。</p>
+      <div class="card-footer">
+        <span class="tag">人工智慧</span><span class="tag">數位介入</span><span class="tag">行為成癮</span><span class="tag">神經科學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">💭</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>社交互動 AI 的情感依附與問題性投入：具身與對話系統的批判性敘事回顧</h3>
+      <p class="journal-source">Current Opinion in Psychology (推測)</p>
+      <p>批判性回顧 12 篇主文獻，區分依附、擬人化、陪伴、依賴、成癮建構，發現關係意義存在但未建立行為成癮綜合徵，呼籲縱向分層研究。</p>
+      <div class="card-footer">
+        <span class="tag">人工智慧</span><span class="tag">行為成癮</span><span class="tag">數位介入</span><span class="tag">心理治療</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">😰</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>特質與狀態層面的錯失恐懼 (FOMO) 與問題性社群媒體使用：體驗取樣法揭示 PSMU 症狀預測後續 FOMO 增加</h3>
+      <p class="journal-source">Journal of Behavioral Addictions (推測)</p>
+      <p>263 位年輕成人 7 天 ESM (35 次測量) 動態結構方程模型顯示 PSMU 症狀→狀態 FOMO 為單向時序路徑，修正雙向假設。</p>
+      <div class="card-footer">
+        <span class="tag">行為成癮</span><span class="tag">青少年</span><span class="tag">大學生</span><span class="tag">流行病學</span><span class="tag">認知行為治療</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🗣️</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>親子網路溝通量表 (PCICS) 發展驗證：雙向溝通感知差異預測青少年問題性網路使用</h3>
+      <p class="journal-source">Journal of Family Psychology (推測)</p>
+      <p>824 組日本親子二元驗證 PCICS 多維結構，青少年感知『諮詢障礙低』強力預測較低 PIU (β=-0.51)，父母自我報導接受度關聯較弱，凸顯雙向測量價值。</p>
+      <div class="card-footer">
+        <span class="tag">行為成癮</span><span class="tag">青少年</span><span class="tag">家庭傷害</span><span class="tag">心理治療</span><span class="tag">篩檢工具</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">👂</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>親子溝通對青少年問題性網路使用的保護效應：青少年自身感知較父母報告更具預測力</h3>
+      <p class="journal-source">Journal of Adolescence (推測)</p>
+      <p>同樣 824 組樣本，平均溝通水平獨立預測較低青少年 PIU 但不緩衝代際傳遞；青少年主觀感知權重非對稱 (a3=0.61)，強調以青少年視角為主的干預。</p>
+      <div class="card-footer">
+        <span class="tag">行為成癮</span><span class="tag">青少年</span><span class="tag">家庭傷害</span><span class="tag">心理治療</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">⚽</span>
+        <span class="utility-high utility-sm">高</span>
+      </div>
+      <h3>2026 國際足總世界盃與賭博融入足球生態系統的商業健康決定因子分析</h3>
+      <p class="journal-source">The Lancet (推測)</p>
+      <p>辯論文檢視 2026 世足賽與巴西經驗，指出博彩業透過贊助、官方數據權、直播行銷將賭博嵌入足球環境，提出 11 項環境預防假設，超越廣告限制框架。</p>
+      <div class="card-footer">
+        <span class="tag">賭博疾患</span><span class="tag">公共政策</span><span class="tag">運動博彩</span><span class="tag">社會決定因素</span><span class="tag">傷害減少</span><span class="tag">責任賭博</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/2026/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+      <div class="topic-row">
+        <span class="topic-name">賭博疾患</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+        <span class="topic-count">14</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">行為成癮</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:64%"></div></div>
+        <span class="topic-count">9</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">運動博彩</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">線上賭博</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">公共政策</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">青少年</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">神經科學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">認知行為治療</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">4</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">家庭傷害</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:21%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">流行病學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:21%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">神經影像</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:21%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">fMRI</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">篩檢工具</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">傷害減少</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">人工智慧</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">憂鬱症</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">ADHD</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">自殺風險</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">藥物治療</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">復發預防</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">正念</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">接受與承諾療法</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">體驗性迴避</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">社會決定因素</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">責任賭博</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">多巴胺</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">獎賞迴路</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">衝動控制</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:7%"></div></div>
+        <span class="topic-count">1</span>
+      </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">賭博疾患</span><span class="keyword">運動博彩</span><span class="keyword">線上賭博</span><span class="keyword">公共政策</span><span class="keyword">神經科學</span><span class="keyword">認知行為治療</span><span class="keyword">流行病學</span><span class="keyword">青少年</span><span class="keyword">行為成癮</span><span class="keyword">傷害減少</span><span class="keyword">家庭傷害</span><span class="keyword">人工智慧</span><span class="keyword">篩檢工具</span></div></div>
+
+  <div class="links-section">
+    <a href="https://www.leepsyclinic.com/" class="ext-link" target="_blank" rel="noopener">
+      <span class="ext-icon">🏥</span>
+      <span class="ext-name">李政洋身心診所首頁</span>
+      <span class="ext-arrow">→</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="ext-link" target="_blank" rel="noopener">
+      <span class="ext-icon">📬</span>
+      <span class="ext-name">訂閱電子報</span>
+      <span class="ext-arrow">→</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="ext-link" target="_blank" rel="noopener">
+      <span class="ext-icon">☕</span>
+      <span class="ext-name">Buy Me a Coffee</span>
+      <span class="ext-arrow">→</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3-ultra-550b-a55b</span>
+    <span><a href="https://github.com/u8901006/gambling-disorder">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
