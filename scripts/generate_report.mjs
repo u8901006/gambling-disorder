@@ -11,7 +11,9 @@ import { parseArgs } from "node:util";
 import { dirname } from "node:path";
 
 const API_BASE = "https://integrate.api.nvidia.com/v1";
-const MODELS = ["nvidia/nemotron-3-ultra-550b-a55b"];
+// nemotron-3-ultra-550b-a55b alone kept timing out before sending headers
+// (Node fetch gives up after 5 minutes), so try the faster lightning model first.
+const MODELS = ["nvidia/nemotron-3.5-lightning-30b-a3b", "nvidia/nemotron-3-ultra-550b-a55b"];
 const MAX_TOKENS = 16384;
 const TIMEOUT_MS = 480_000;
 const MAX_RETRIES = 3;
@@ -224,6 +226,7 @@ async function callNvidiaApi(apiKey, papersData) {
           continue;
         }
 
+        parsed._model = model;
         console.error(`[INFO] Analysis complete with ${model}: ${parsed.top_picks?.length ?? 0} top picks, ${parsed.all_papers?.length ?? 0} total`);
         return parsed;
       } catch (err) {
